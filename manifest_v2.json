@@ -1,0 +1,55 @@
+{
+  "item": {
+    "id": "com.naoh.velarps",
+    "restype": "quick_app",
+    "name": "猜拳",
+    "description": "# 猜拳\n\n是一个在小米手环上的快应用，可以与AI猜拳，也可以通过AstroLink 联机与好友猜拳或发送消息。\n\n# 适配\n小米手环9Pro，10Pro\n\n本游戏是一款以猜拳石头剪刀布为基础的趣味娱乐游戏，包含联机功能和AI对战。\n\n本产品为付费游戏，购买后即可解锁对应游戏内容，请确认后再购买。\n\n如需使用联机，请安装Canopus模块管理器和AstroLink模块，不提供教程安装，购买前三思。\n\n游戏可能因设备兼容性、系统更新等原因出现异常，开发者将尽力维护。\n\n未经授权，禁止破解、复制或传播本游戏。\n\n由于数字游戏内容的特殊性，购买成功并完成交付后，原则上不支持退款，请购买前谨慎确认。 法律法规另有规定或符合退款条件的除外。\n\n购买即表示您已了解以上说明。\n\n感谢支持《猜拳》",
+    "preview": [
+      "media/16.png",
+      "media/17.png",
+      "media/18.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/15.png",
+    "author": [
+      {
+        "name": "qyhOH",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=t%2BUkkpVMCcpw%2B5E4qRIfO5yrzex3opvYOkSnXQm05QNh4SNRR2sKeuwg1t0IaylT&busi_data=eyJncm91cENvZGUiOiIxMTM3NTM5OTU3IiwidG9rZW4iOiJvemc5OHZLU1p4TzFGeXhWc05wd1dYTHVEd0ZTUGx6aDB2UWdOMlV6ZGp1QmgwdklrdVVqRC90V2FuNjJTQ2h2IiwidWluIjoiMzUzMDI4NDQwMCJ9&data=MAuZqmh0WaLP-3bC2kJqTMyo4Hl-YJ-NHU1AUPC4FCQJMrySC-JsMy5SK0_SH5DnS06iGh21qhxhw1N876eu0Q&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.1.2",
+      "file_name": "downloads/com.naoh.velarps.release.1.1.2.rpk",
+      "versionCode": 5
+    },
+    "xmb10p": {
+      "version": "1.1.2",
+      "file_name": "downloads/com.naoh.velarps.release.1.1.2.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
